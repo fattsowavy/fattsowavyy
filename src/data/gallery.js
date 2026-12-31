@@ -18,6 +18,8 @@ const details = {
     description:
       "With the Developer Student Club at Muslim University of Indonesia, where I led the machine learning division.",
     date: "Jan - Jul 2026",
+    link: "https://www.instagram.com/p/DUXQ7AvkQ6C/",
+    linkLabel: "View post",
   },
   "03-iclabs.jpg": {
     title: "Computer Laboratory Assistant",
