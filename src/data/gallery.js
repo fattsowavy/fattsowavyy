@@ -10,6 +10,8 @@ const details = {
     description:
       "Iizuka Campus, Japan, during the Graduate Research Program with the NLP Laboratory.",
     date: "Apr – Jun 2026",
+    link: "https://www.instagram.com/reel/DZ4RTWdlg1t/",
+    linkLabel: "Watch presentation",
   },
   "02-DSC.jpg": {
     title: "UMI Developer Student Club",
