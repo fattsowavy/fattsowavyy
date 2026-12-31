@@ -22,6 +22,8 @@ const details = {
     description:
       'As a lab assistant I teach hands-on programming classes and handle IT support, here presenting "Speech Recognition" to students.',
     date: "Jan 2025 - Present",
+    link: "https://www.instagram.com/reel/Dc5bayFpHqy/",
+    linkLabel: "Watch reel",
   },
   "04-support.jpg": {
     title: "NVIDIA DLI Workshop Assistant",
